@@ -20,9 +20,7 @@
 - `lib/core/` — глобальні налаштування (тема додатку).
 - `lib/features/profile/models/` — структури даних (UserProfile).
 - `lib/features/profile/screens/` — головні екрани (ProfileScreen).
-- `lib/features/profile/widgets/` — окремі компоненти інтерфейсу (ProfileCard, ContactInfo).
-
 ---
 
 ## 📸 Скріншоти
-<img src="screenshots/profile_main.png" width="300" />
+![Головний екран](screenshots/screenshot-1.png)
